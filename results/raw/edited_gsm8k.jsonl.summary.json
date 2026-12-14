@@ -1,0 +1,7 @@
+{
+  "task": "gsm8k",
+  "model": "/data/edited/alpha_1_0",
+  "n": 1319,
+  "acc": 0.7725549658832449,
+  "invalid": 1
+}

@@ -1,0 +1,160 @@
++ export HF_HOME=/data/hf
++ HF_HOME=/data/hf
++ source /home/ubuntu/venv/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ '[' -n /usr/bin/bash -o -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ VIRTUAL_ENV=/home/ubuntu/venv
+++ export VIRTUAL_ENV
+++ _OLD_VIRTUAL_PATH=/home/ubuntu/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ PATH=/home/ubuntu/venv/bin:/home/ubuntu/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ export PATH
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(venv) '
+++ export PS1
+++ VIRTUAL_ENV_PROMPT='(venv) '
+++ export VIRTUAL_ENV_PROMPT
+++ '[' -n /usr/bin/bash -o -n '' ']'
+++ hash -r
++ cd /home/ubuntu/pome
++ python pome_edit.py --base mistralai/Mistral-7B-v0.1 --ft meta-math/MetaMath-Mistral-7B --out_root /data/edited --alphas 1.0 1.5 2.0 --truncation 0.5 --layer up_proj
+loading checkpoints
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.97s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.52s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.59s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.94s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.54s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.60s/it]
+edited model.layers.0.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 0.9652660244510911
+edited model.layers.1.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 0.9857126136650219
+edited model.layers.2.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0016680602511698
+edited model.layers.3.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0109963317439197
+edited model.layers.4.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.017663693743812
+edited model.layers.5.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0170084105471422
+edited model.layers.6.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0145448974664786
+edited model.layers.7.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.014578918022654
+edited model.layers.8.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0118072949151105
+edited model.layers.9.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0136873540466136
+edited model.layers.10.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0225517453133532
+edited model.layers.11.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.03438358181842
+edited model.layers.12.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0359754417647544
+edited model.layers.13.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0395134986537187
+edited model.layers.14.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0421561102322296
+edited model.layers.15.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.044256969876594
+edited model.layers.16.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0429803937589486
+edited model.layers.17.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0395837103392456
+edited model.layers.18.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0315466113897276
+edited model.layers.19.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0228052683409936
+edited model.layers.20.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0236707647724972
+edited model.layers.21.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0186790756875403
+edited model.layers.22.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.016833264027367
+edited model.layers.23.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 1.0072367627796206
+edited model.layers.24.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 0.9991921275104435
+edited model.layers.25.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 0.9999989177044514
+edited model.layers.26.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 0.9881947733416666
+edited model.layers.27.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 0.9738514403293651
+edited model.layers.28.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 0.96662185509592
+edited model.layers.29.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 0.9509751357034958
+edited model.layers.30.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 0.9238690876709792
+edited model.layers.31.mlp.up_proj.weight rank kept 2048 of 4096 ||S|| 0.8476577356741936
+saved /data/edited/alpha_1_0
+saved /data/edited/alpha_1_5
+saved /data/edited/alpha_2_0
++ echo EDIT_DONE
+EDIT_DONE
++ for A in 1.0 1.5 2.0
++ python eval_driver.py --model /data/edited/alpha_1.0 --task gsm8k --data_file results/heldout_gsm8k.jsonl --out results/heldout_alpha_1.0.jsonl
+problems: 300
+INFO 12-14 10:09:56 __init__.py:207] Automatically detected platform cuda.
+Traceback (most recent call last):
+  File "/home/ubuntu/pome/eval_driver.py", line 141, in <module>
+    main()
+  File "/home/ubuntu/pome/eval_driver.py", line 104, in main
+    llm = LLM(model=args.model, gpu_memory_utilization=args.gpu_memory_utilization,
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/utils.py", line 1022, in inner
+    return fn(*args, **kwargs)
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/entrypoints/llm.py", line 242, in __init__
+    self.llm_engine = self.engine_class.from_engine_args(
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/engine/llm_engine.py", line 486, in from_engine_args
+    engine_config = engine_args.create_engine_config(usage_context)
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/engine/arg_utils.py", line 1127, in create_engine_config
+    model_config = self.create_model_config()
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/engine/arg_utils.py", line 1047, in create_model_config
+    return ModelConfig(
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/config.py", line 304, in __init__
+    hf_config = get_config(self.model, trust_remote_code, revision,
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/transformers_utils/config.py", line 256, in get_config
+    if is_gguf or file_or_path_exists(
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/transformers_utils/config.py", line 168, in file_or_path_exists
+    cached_filepath = try_to_load_from_cache(repo_id=model,
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 106, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 154, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/data/edited/alpha_1.0'. Use `repo_type` argument if needed.
++ for A in 1.0 1.5 2.0
++ python eval_driver.py --model /data/edited/alpha_1.5 --task gsm8k --data_file results/heldout_gsm8k.jsonl --out results/heldout_alpha_1.5.jsonl
+problems: 300
+INFO 12-14 10:10:00 __init__.py:207] Automatically detected platform cuda.
+Traceback (most recent call last):
+  File "/home/ubuntu/pome/eval_driver.py", line 141, in <module>
+    main()
+  File "/home/ubuntu/pome/eval_driver.py", line 104, in main
+    llm = LLM(model=args.model, gpu_memory_utilization=args.gpu_memory_utilization,
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/utils.py", line 1022, in inner
+    return fn(*args, **kwargs)
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/entrypoints/llm.py", line 242, in __init__
+    self.llm_engine = self.engine_class.from_engine_args(
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/engine/llm_engine.py", line 486, in from_engine_args
+    engine_config = engine_args.create_engine_config(usage_context)
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/engine/arg_utils.py", line 1127, in create_engine_config
+    model_config = self.create_model_config()
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/engine/arg_utils.py", line 1047, in create_model_config
+    return ModelConfig(
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/config.py", line 304, in __init__
+    hf_config = get_config(self.model, trust_remote_code, revision,
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/transformers_utils/config.py", line 256, in get_config
+    if is_gguf or file_or_path_exists(
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/transformers_utils/config.py", line 168, in file_or_path_exists
+    cached_filepath = try_to_load_from_cache(repo_id=model,
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 106, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 154, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/data/edited/alpha_1.5'. Use `repo_type` argument if needed.
++ for A in 1.0 1.5 2.0
++ python eval_driver.py --model /data/edited/alpha_2.0 --task gsm8k --data_file results/heldout_gsm8k.jsonl --out results/heldout_alpha_2.0.jsonl
+problems: 300
+INFO 12-14 10:10:04 __init__.py:207] Automatically detected platform cuda.
+Traceback (most recent call last):
+  File "/home/ubuntu/pome/eval_driver.py", line 141, in <module>
+    main()
+  File "/home/ubuntu/pome/eval_driver.py", line 104, in main
+    llm = LLM(model=args.model, gpu_memory_utilization=args.gpu_memory_utilization,
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/utils.py", line 1022, in inner
+    return fn(*args, **kwargs)
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/entrypoints/llm.py", line 242, in __init__
+    self.llm_engine = self.engine_class.from_engine_args(
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/engine/llm_engine.py", line 486, in from_engine_args
+    engine_config = engine_args.create_engine_config(usage_context)
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/engine/arg_utils.py", line 1127, in create_engine_config
+    model_config = self.create_model_config()
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/engine/arg_utils.py", line 1047, in create_model_config
+    return ModelConfig(
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/config.py", line 304, in __init__
+    hf_config = get_config(self.model, trust_remote_code, revision,
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/transformers_utils/config.py", line 256, in get_config
+    if is_gguf or file_or_path_exists(
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/vllm/transformers_utils/config.py", line 168, in file_or_path_exists
+    cached_filepath = try_to_load_from_cache(repo_id=model,
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 106, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/home/ubuntu/venv/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 154, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/data/edited/alpha_2.0'. Use `repo_type` argument if needed.
++ echo TUNE_DONE
+TUNE_DONE

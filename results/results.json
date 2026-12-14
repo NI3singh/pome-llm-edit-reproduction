@@ -1,0 +1,71 @@
+{
+  "baseline": {
+    "model": "meta-math/MetaMath-Mistral-7B",
+    "gsm8k": {
+      "n": 1319,
+      "acc": 0.7808946171341926,
+      "correct": 1030,
+      "invalid": 2
+    },
+    "math": {
+      "n": 5000,
+      "acc": 0.2768,
+      "correct": 1384,
+      "invalid": 195
+    }
+  },
+  "edited": {
+    "alpha": 1,
+    "gsm8k": {
+      "n": 1319,
+      "acc": 0.7725549658832449,
+      "correct": 1019,
+      "invalid": 1
+    },
+    "math": {
+      "n": 5000,
+      "acc": 0.2808,
+      "correct": 1404,
+      "invalid": 213
+    }
+  },
+  "alpha_tuning": [
+    {
+      "alpha": 1.0,
+      "n": 300,
+      "correct": 278,
+      "acc": 0.9266666666666666
+    },
+    {
+      "alpha": 1.5,
+      "n": 300,
+      "correct": 277,
+      "acc": 0.9233333333333333
+    },
+    {
+      "alpha": 2.0,
+      "n": 300,
+      "correct": 276,
+      "acc": 0.92
+    }
+  ],
+  "posthoc_gsm8k": [
+    {
+      "alpha": 1.5,
+      "n": 1319,
+      "correct": 1038,
+      "acc": 0.7869598180439727
+    },
+    {
+      "alpha": 2.0,
+      "n": 1319,
+      "correct": 1039,
+      "acc": 0.7877179681576952
+    }
+  ],
+  "gpu": "NVIDIA L40S 48 GB (Brev, Crusoe)",
+  "driver": "565.57.01",
+  "vllm": "0.7.3",
+  "torch": "2.5.1+cu124",
+  "runtime_min": 60
+}

@@ -1,0 +1,7 @@
+{
+  "task": "gsm8k",
+  "model": "meta-math/MetaMath-Mistral-7B",
+  "n": 1319,
+  "acc": 0.7808946171341926,
+  "invalid": 2
+}

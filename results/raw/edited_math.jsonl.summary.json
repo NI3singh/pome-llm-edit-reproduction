@@ -1,0 +1,7 @@
+{
+  "task": "math",
+  "model": "/data/edited/alpha_1_0",
+  "n": 5000,
+  "acc": 0.2808,
+  "invalid": 213
+}
